@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CIAM Tle SE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#102b4e">
+</head>
+
+<body>
+
+    <header>
+        <h1>CIAM Tle SE</h1>
+        <p>Ton espace de réussite en mathématiques</p>
+    </header>
+
+    <main>
+        <section id="pageCours" class="page-cachee">
+    <h2>📚 Cours de mathématiques</h2>
+    <p>Bienvenue dans les cours de CIAM Tle SE.</p>
+
+    <div class="liste-chapitres">
+        <div class="chapitre">
+            <h3>Chapitres de Terminale SE</h3>
+            <p>Les chapitres seront ajoutés à partir du manuel CIAM Tle SE.</p>
+        </div>
+    </div>
+
+    <button onclick="retourAccueil()">Retour à l'accueil</button>
+</section><section id="pageExercices" class="page-cachee">
+    <h2>✏️ Exercices de mathématiques</h2>
+    <p>Entraîne-toi avec les exercices de CIAM Tle SE.</p>
+
+    <div class="liste-chapitres">
+        <div class="chapitre">
+            <h3>Exercices par chapitre</h3>
+            <p>Les exercices seront classés selon les chapitres du manuel CIAM Tle SE.</p>
+        </div>
+    </div>
+
+    <button onclick="retourAccueil()">Retour à l'accueil</button>
+</section><section id="pageCorrections" class="page-cachee">
+    <h2>📖 Corrections de mathématiques</h2>
+    <p>Retrouve les solutions détaillées des exercices.</p>
+
+    <div class="liste-chapitres">
+        <div class="chapitre">
+            <h3>Corrections par chapitre</h3>
+            <p>Les corrections seront organisées selon le manuel CIAM Tle SE.</p>
+        </div>
+    </div>
+
+    <button onclick="retourAccueil()">Retour à l'accueil</button>
+</section>
+        <section class="accueil">
+            <h2>Bienvenue !</h2>
+            <p>Prépare efficacement ton examen de Terminale SE.</p>
+            <button onclick="commencer()">Commencer</button>
+        </section>
+
+        <section class="menu">
+            <div class="carte" onclick="ouvrirCours()">
+    <h3>📚 Cours</h3>
+    <p>Découvre les chapitres.</p>
+</div>
+
+            <div class="carte" onclick="ouvrirExercices()">
+    <h3>✏️ Exercices</h3>
+    <p>Entraîne-toi régulièrement.</p>
+</div>
+
+            <div class="carte" onclick="ouvrirCorrections()">
+    <h3>📖 Corrections</h3>
+    <p>Comprends les solutions.</p>
+</div>
+
+            <div class="carte" onclick="ouvrirBac()">
+    <h3>🎓 Préparation BAC</h3>
+    <p>Prépare ton examen.</p>
+</div>
+        </section><section id="pageBac" class="page-cachee">
+    <h2>🎓 Préparation au BAC</h2>
+    <p>Prépare ton examen de mathématiques.</p>
+
+    <div class="liste-chapitres">
+        <div class="chapitre">
+            <h3>Sujets de BAC</h3>
+            <p>Les sujets seront classés par année et par session.</p>
+        </div>
+
+        <div class="chapitre">
+            <h3>Corrections des sujets</h3>
+            <p>Retrouve les solutions détaillées des épreuves.</p>
+        </div>
+    </div>
+
+    <button onclick="retourAccueil()">Retour à l'accueil</button>
+</section>
+    </main>
+
+    <footer>
+        <p>CIAM Tle SE © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
